@@ -1,0 +1,2 @@
+# 本项目无需要执行安装脚本的依赖，白名单为空。
+allowBuilds: { '@google/genai': set this to true or false, protobufjs: set this to true or false }
